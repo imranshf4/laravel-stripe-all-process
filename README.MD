@@ -110,7 +110,7 @@ Route::controller(StripePaymentController::class)->group(function(){
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Laravel 11 Stripe Payment Gateway Integration Example - ItSolutionStuff.com</title>
+    <title>Laravel 12 Stripe Payment Gateway Integration</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
     <style type="text/css">
@@ -126,7 +126,7 @@ Route::controller(StripePaymentController::class)->group(function(){
     <div class="row">
         <div class="col-md-8 offset-md-2">
             <div class="card mt-5">
-                <h3 class="card-header p-3">Laravel 11 Stripe Payment Gateway Integration Example - ItSolutionStuff.com</h3>
+                <h3 class="card-header p-3">Laravel 12 Stripe Payment Gateway Integration Example - mit.com</h3>
                 <div class="card-body">
 
                     @session('success')
