@@ -4,9 +4,9 @@ This guide explains how to integrate **Stripe Payment Gateway** in a **Laravel 1
 
 ---
 
-## 🚀 Steps to Integrate Stripe in Laravel 11
+## 🚀 Steps to Integrate Stripe in Laravel 12
 
-### **Step 1: Install Laravel 11**
+### **Step 1: Install Laravel 12**
 
 ```bash
 composer create-project laravel/laravel example-app
@@ -217,4 +217,4 @@ Name: Test
 
 ## ✅ Completed
 
-Stripe payment integration is now successfully implemented in Laravel 11.
+Stripe payment integration is now successfully implemented in Laravel 12.
